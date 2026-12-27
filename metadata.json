@@ -1,0 +1,8 @@
+{
+  "name": "Ask Jordi Johnny",
+  "description": "Find the right words for any moment. Premium emotional communication companion for responding thoughtfully and confidently.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
